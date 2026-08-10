@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebFit - Wii Style Gym</title>
+    
+    <!-- Third Party Libraries -->
+    <script src="js/libs/chart.js"></script>
+    <!-- model-viewer must load as a module (it's an ES Module) -->
+    <script type="module" src="js/libs/model-viewer.min.js"></script>
+    <!-- 3D Model registry (edit this to add your .glb files) -->
+    <script src="assets/models/manifest.js"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Components -->
+    <script src="js/components/WiiCard.js" defer></script>
+    <script src="js/components/States.js" defer></script>
+    <script src="js/components/ConfirmDialog.js" defer></script>
+    <script src="js/components/WiiModel.js" defer></script>
+    <script src="js/components/ModelPicker.js" defer></script>
+    <script src="js/components/ExerciseCard.js" defer></script>
+    <script src="js/components/ExerciseEditor.js" defer></script>
+    <script src="js/components/RoutineCard.js" defer></script>
+    <script src="js/components/RoutineBuilder.js" defer></script>
+    <script src="js/components/WorkoutLogger.js" defer></script>
+    <script src="js/components/WiiChart.js" defer></script>
+    <script src="js/components/WiiAvatar.js" defer></script>
+    <script src="js/components/LevelUpDialog.js" defer></script>
+    <script src="js/components/SessionSummaryDialog.js" defer></script>
+    
+    <!-- Views / Debug -->
+    <script src="js/views/ExercisesView.js" defer></script>
+    <script src="js/views/RoutinesView.js" defer></script>
+    <script src="js/views/SessionView.js" defer></script>
+    <script src="js/views/SessionHistoryView.js" defer></script>
+    <script src="js/views/DashboardView.js" defer></script>
+    <script src="js/views/ProfileView.js" defer></script>
+    <script src="js/debug.js" defer></script>
+    
+    <!-- Core App files -->
+    <script src="js/db.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <div id="app-container">
+        <!-- Main Navigation Bar -->
+        <nav id="main-nav">
+            <div class="nav-brand" id="nav-brand-dashboard">
+                <span class="wiifit-text">Web</span><span class="wiifit-subtext">Fit</span>
+            </div>
+            <ul class="nav-links">
+                <li><button class="nav-btn wii-btn" data-view="dashboard">Inicio</button></li>
+                <li><button class="nav-btn wii-btn" data-view="exercises">Ejercicios</button></li>
+                <li><button class="nav-btn wii-btn" data-view="routines">Rutinas</button></li>
+                <li><button class="nav-btn wii-btn" data-view="sessions">Historial</button></li>
+                <li><button class="nav-btn wii-btn debug-btn" data-view="debug">⚙️ Test</button></li>
+            </ul>
+        </nav>
+
+        <!-- Dynamic Content -->
+        <main id="app-content">
+            <div class="wii-loading-container">
+                <div class="wii-spinner"></div>
+                <p>Cargando WebFit...</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

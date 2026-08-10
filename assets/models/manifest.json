@@ -1,0 +1,12 @@
+[
+  {
+    "id": "none",
+    "label": "Sin modelo (Icono automático)",
+    "path": "none"
+  },
+  {
+    "id": "placeholder",
+    "label": "Caja de Entrenamiento (3D)",
+    "path": "assets/models/place_holder.glb"
+  }
+]
