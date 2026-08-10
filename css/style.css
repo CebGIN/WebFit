@@ -184,6 +184,7 @@ body {
 
 /* Common Card Base */
 .wii-card-base {
+    display: block;
     background: var(--wii-white);
     border-radius: var(--radius-card);
     padding: var(--spacing-lg);
